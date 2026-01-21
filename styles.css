@@ -1,0 +1,89 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: 60px 1fr;
+  height: 100vh;
+}
+
+.header {
+  grid-column: 1 / 3;
+  background: #222;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sidebar {
+  background: #f0f0f0;
+  padding: 10px;
+}
+
+.sidebar button,
+.sidebar input {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 8px;
+}
+
+.content {
+  padding: 10px;
+  height: 100%;
+}
+
+/* WORLD FULL SCREEN GRID */
+#world {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  background: skyblue;
+  gap: 2px;
+}
+
+/* TILE */
+.tile {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  image-rendering: pixelated;
+}
+
+/* BLOCKS */
+.grass { background-image: url("image/Grass.png"); }
+.dirt  { background-image: url("image/Dirt.jpeg"); }
+.rock  { background-image: url("image/Stone.jpeg"); }
+.tree  { background-image: url("image/wood.jpeg"); }
+.leaves { background-image: url("image/leaves.jpeg"); }
+
+/* INVENTORY */
+#inventory {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.inv-item {
+  width: 35px;
+  height: 35px;
+  border: 1px solid black;
+  background-size: cover;
+  cursor: pointer;
+  image-rendering: pixelated;
+}
+
+.inv-item.grass { background-image: url("image/Grass.png"); }
+.inv-item.dirt  { background-image: url("image/Dirt.jpeg"); }
+.inv-item.rock  { background-image: url("image/Stone.jpeg"); }
+.inv-item.tree  { background-image: url("image/wood.jpeg"); }
+.inv-item.leaves { background-image: url("image/leaves.jpeg"); }

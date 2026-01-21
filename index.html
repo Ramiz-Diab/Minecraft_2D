@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>2D Minecraft</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="js.js" defer></script>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header class="header">
+      <h1>2D Minecraft</h1>
+    </header>
+
+    <aside class="sidebar">
+      <h3>Map Size</h3>
+      <input id="mapSize" type="number" placeholder="15" min="10" max="40" />
+      <button id="createMap">Create Map</button>
+
+      <hr />
+
+      <h3>Tools</h3>
+      <button data-tool="axe">🪓 Axe</button>
+      <button data-tool="pickaxe">⛏ Pickaxe</button>
+      <button data-tool="shovel">🧹 Shovel</button>
+
+      <hr />
+
+      <h3>Inventory</h3>
+      <div id="inventory"></div>
+
+      <button id="reset">Reset</button>
+    </aside>
+
+    <main class="content">
+      <div id="world"></div>
+    </main>
+
+  </div>
+
+</body>
+</html>
